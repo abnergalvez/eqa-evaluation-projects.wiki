@@ -1,1 +1,29 @@
-[![](https://mermaid.ink/img/eyJjb2RlIjoic2VxdWVuY2VEaWFncmFtXG4gICAgQWxpY2UtPj4rSm9objogSGVsbG8gSm9obiwgaG93IGFyZSB5b3U_XG4gICAgQWxpY2UtPj4rSm9objogSm9obiwgY2FuIHlvdSBoZWFyIG1lP1xuICAgIEpvaG4tLT4-LUFsaWNlOiBIaSBBbGljZSwgSSBjYW4gaGVhciB5b3UhXG4gICAgSm9obi0tPj4tQWxpY2U6IEkgZmVlbCBncmVhdCFcbiAgICAgICAgICAgICIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoic2VxdWVuY2VEaWFncmFtXG4gICAgQWxpY2UtPj4rSm9objogSGVsbG8gSm9obiwgaG93IGFyZSB5b3U_XG4gICAgQWxpY2UtPj4rSm9objogSm9obiwgY2FuIHlvdSBoZWFyIG1lP1xuICAgIEpvaG4tLT4-LUFsaWNlOiBIaSBBbGljZSwgSSBjYW4gaGVhciB5b3UhXG4gICAgSm9obi0tPj4tQWxpY2U6IEkgZmVlbCBncmVhdCFcbiAgICAgICAgICAgICIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
+```mermaid
+sequenceDiagram
+    participant MU as Municipio
+    participant AP as SCAM
+    participant ER as Encargado Regional
+    participant EN as Encargado Nacional
+
+loop inicio
+    EN->>MU: convenio / resolución
+    MU-->>EN: convenio / resolución / documentos para el registro
+end
+
+    EN->>AP: Crear etapas
+    EN->>AP: Crear compromisos
+    EN->>AP: Crear subcompromiso
+    ER->>AP: Registrar municipio
+    EN->>AP: Registrar municipio
+    AP-->>MU: Envío de credenciales
+    MU-->>AP: Subir documento o url
+
+ EN-->>AP: revisión de documentos
+
+ EN-->>AP: Tiempo de extensión para subida de documentos
+
+ EN-->>AP: Subir auditorias periódicas
+
+ EN->>AP: Cierre de proceso 
+
+```
