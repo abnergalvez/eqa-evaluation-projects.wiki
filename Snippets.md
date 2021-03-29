@@ -1,0 +1,1 @@
+fragmentos de codigo importantes
