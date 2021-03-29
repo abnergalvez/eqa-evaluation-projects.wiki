@@ -8,17 +8,17 @@
 * [Estados de Aplicacion](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Estados)
 * [Snippets](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Snippets)
 
-Sobre el proyecto
+## Sobre el proyecto
 
-Participantes
+## Participantes
 
-Desarrollador
+## Desarrollador
 
-Planificación General
+## Planificación General
 
-Tecnología Usada
+## Tecnología Usada
 
-Instalación
+## Instalación
 
 
 
