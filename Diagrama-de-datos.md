@@ -1,1 +1,3 @@
-![](https://eqa1-my.sharepoint.com/personal/abner_galvez_eqa_org/Documents/eqa-evaluation-projects_data/eqa-ev-data.png?raw=true)
+
+
+<img src="https://i.ibb.co/PDLwqbH/eqa-ev-data.png" width="800">
