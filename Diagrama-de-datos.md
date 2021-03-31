@@ -123,3 +123,23 @@ NOTA: .
 
 NOTA: .
 
+### SELECTED (selección de expertos)
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|status | Estado de la selección (enviada_experto, enviada_institucion, reenviada_institucion, rechazada_experto_institucion, rechazada, aceptada_experto, aceptada_institucion)|
+|justification| Texto de justificación en caso de rechazo de institución para reenviar a institución|
+|expert_proposal_date | Fecha de propuesta al experto|
+|expert_reply | Respuesta del experto a propuesta|
+|expert_reply_date | Fecha de respuesta del experto|
+|institution_proposal_date | Fecha de propuesta a la institución|
+|institution_reply | Respuesta institución (SI/NO)|
+|institution_reply_date |Fecha de respuesta institución|
+|end_evaluation_date | Fecha de termino de la evaluación|
+|send_documentation_expert_date |Fecha de envío de documentación/memoria al experto|
+|project_id | Identificador del proyecto asociado|
+|user_id |Identificador del usuario experto asociado|
+
+NOTAS: se podrían agregar mas datos para registrar el porque de los rechazos.
+
+
+
