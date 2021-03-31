@@ -139,7 +139,9 @@ NOTA: .
 |project_id | Identificador del proyecto asociado|
 |user_id |Identificador del usuario experto asociado|
 
-NOTAS: se podrían agregar mas datos para registrar el porque de los rechazos, se debe agregar una tabla con los documentos de evaluación y versiones.
+NOTAS: 
+* se podrían agregar mas datos para registrar el porque de los rechazos, se debe agregar una tabla con los documentos de evaluación y versiones.
+* se debe agregar la fecha de cierre y aceptación de la institución de la evaluación.
 
 ### FOLLOW (Seguimiento)
 | **Campos**|**Explicación**|
@@ -164,4 +166,17 @@ NOTA: se puede agregar el texto del correo de seguimiento para cada envío.
 
 NOTA: se podría agregar el motivo/error encontrado para enviarse por correo al experto.
 
+### FINAL_FIXES (Revisiones de Institucion)
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|selected_id|Identificador de selección del experto |
+|institution_revision_date|Fecha de revisión de Institución|
+|email_error_detect_date|Fecha de envío de email para que el experto corrija la evaluación|
+|expert_fixed_date|Fecha de evaluación corregida por el experto|
+|send_fixed_to_institution_date|Fecha de envió de evaluación corregida a la institución|
+|number|numero de versión corrección (1,2,3,n)|
+
+NOTA: 
+* se podría agregar el motivo/error encontrado para enviarse por correo al experto.
+* Se podrían juntar las entidades/tablas "Fixes" y dejarlas en una sola, indicando quien es el que revisa.
 
