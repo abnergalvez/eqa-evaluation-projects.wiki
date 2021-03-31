@@ -12,7 +12,7 @@ A continuación se detalla la explicación de algunos conceptos que se utilizara
 |Corrección| En la acción que realiza el experto/evaluador para enmendar los errores que se detectan en la evaluación luego de una revisión |
 |Revisión| Es la acción que realiza el coordinador/gestor/institución para detectar errores cometidos en la evaluación|
 |Seguimiento| Es la acción que realiza el coordinador/gestor para saber el estado de la evaluación, comunicándose con el evaluador por medio de mensajes de correo electrónico o cualquier otro medio y saber si hay algún inconveniente en el proceso|
-|Selección| Es la acción que realiza el coordinador/gestor para asociar idóneamente el *proyecto* con un *experto*, para luego seguir con el proceso|
+|Selección| Es la acción que realiza el coordinador/gestor para asociar idóneamente el **proyecto** con un **experto**, para luego seguir con el proceso|
 |Propuesta| Es la acción que realiza el coordinador/gestor donde invita al experto a realizar la evaluación de un proyecto a fin con su perfil, asi también cuando se le envía el perfil del experto a la institución (CORFO) para su decisión final (acepta/rechaza) de idoneidad para realizar la evaluación  |
 |Experto| Persona/usuario que domina un área o tema especifico con gran experiencia y capacidades para evaluar|
 |Evaluador| Experto que se encarga de la evaluación de un proyecto seleccionado para ello |
