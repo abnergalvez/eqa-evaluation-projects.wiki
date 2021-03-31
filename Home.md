@@ -1,7 +1,7 @@
 ##  Contenidos (indice)
 
 * [Antecedentes Generales](https://github.com/abnergalvez/eqa-evaluation-projects/wiki)
-* [Definiciones](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Definicione)
+* [Definiciones](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Definiciones)
 * [Diagrama de Actividades](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Diagrama-de-actividades)
 * [Diagrama de Secuencia](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Diagrama-de-secuencia)
 * [Diagrama de Datos](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Diagrama-de-datos)
