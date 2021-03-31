@@ -139,7 +139,29 @@ NOTA: .
 |project_id | Identificador del proyecto asociado|
 |user_id |Identificador del usuario experto asociado|
 
-NOTAS: se podrían agregar mas datos para registrar el porque de los rechazos.
+NOTAS: se podrían agregar mas datos para registrar el porque de los rechazos, se debe agregar una tabla con los documentos de evaluación y versiones.
 
+### FOLLOW (Seguimiento)
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|selected_id|Identificador de selección del experto |
+|email_follow_1_date|Fecha del 1er correo de seguimiento |
+|email_follow_2_date|Fecha del 2do correo de seguimiento|
+|email_follow_3_date|Fecha del 3er correo de seguimiento|
+
+NOTA: se puede agregar el texto del correo de seguimiento para cada envío.
+
+
+### FIRST_FIXES (Revisiones de Coordinador/Gestor)
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|selected_id|Identificador de selección del experto |
+|eqa_revision_date|Fecha de revisión de coordinador eqa |
+|error_detect_date|Fecha de detección de errores|
+|email_error_detect_date|Fecha de envío de email para que el experto corrija la evaluación|
+|expert_fixed_date|Fecha de evaluación corregida por el experto|
+|number|numero de versión corrección (1,2,3,n)|
+
+NOTA: se podría agregar el motivo/error encontrado para enviarse por correo al experto.
 
 
