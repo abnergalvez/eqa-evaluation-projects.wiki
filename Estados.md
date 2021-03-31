@@ -36,7 +36,7 @@ Aquí se definen los distinto estados según las entidades y usuarios que intera
 |to_eqa_review| Evaluación recepcionada para revisar por eqa  |
 |waiting_fix_eqa_review| Evaluación (revisada por eqa) con errores y enviada para corrección del experto  |
 |to_institucion_review| Evaluación recepcionada para revisar por la institución (marcado antes de enviar a la institución)*|
-|sent_institucion_review| Evaluación enviada para revisar por la institución|
+|sent_for_institucion_review| Evaluación enviada para revisar por la institución|
 |waiting_fix_institution_review| Evaluación (revisada por la institución) con errores y enviada para corrección del experto |
 |acepted_by_institution| Aceptada y terminada por la institución |
 |deleted_by_institution| Eliminada por la institución |
