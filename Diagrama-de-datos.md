@@ -1,3 +1,3 @@
 
 
-<img src="https://i.ibb.co/PDLwqbH/eqa-ev-data.png" width="800">
+<img src="https://github.com/abnergalvez/eqa-evaluation-projects/blob/develop/documentation/images/eqa-ev-data.png" width="1100">
