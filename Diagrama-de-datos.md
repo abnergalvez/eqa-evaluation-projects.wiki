@@ -86,16 +86,25 @@ NOTA: se debe agregar el tipo de cuenta (Corriente, Vista, Ahorro).
 ### PROJECTS (a evaluar)
 | **Campos**|**Explicación**|
 |-------|----------------------------------------------|
-|bank_code |código del banco|
-|bank_code |código del banco|
-|bank_code |código del banco|
-|bank_code |código del banco|
-|bank_code |código del banco|
-|bank_code |código del banco|
-|bank_code |código del banco|
-|bank_code |código del banco|
-|bank_code |código del banco|
+|project_code |código del proyecto usado por EQA, la institución y expertos para designación|
+|eqa_code |código solo de uso por EQA |
+|company_id |identificador usado por CORFO (no hay relación con otra entidad en esta BD)|
+|benefited_company|Nombre de empresa beneficiada |
+|dni_company|RUT o DNI de la empresa|
+|name_project|Nombre del proyecto |
+|general_goal|Objetivo General|
+|specific_goal|Objetivos Específicos|
+|collaborator1|Nombre de empresa colaboradora1|
+|collaborator2|Nombre de empresa colaboradora2|
+|collaborator3|Nombre de empresa colaboradora3|
+|required_profile|Datos del perfil/usuario requerido para evaluar que están asociados con el titulo, sector, industria y especialidades|
+|limit_days|Cantidad de días para realizar la evaluación|
+|reception_date|Fecha de recepción del proyecto a evaluar por parte de EQA|
+|final_acepted_institution_date|fecha de aceptación de la evaluación por parta de la institución|
+|url_documentation|Link donde esta la documentación/memoria del proyecto|
+|user_id|Identificador del usuario responsable (puede ser gestor o administrador solamente)|
+|call_id|Identificador de la convocatoria asociada|
 
-NOTA: se debe agregar el tipo de cuenta (Corriente, Vista, Ahorro).
+NOTA: .
 
 
