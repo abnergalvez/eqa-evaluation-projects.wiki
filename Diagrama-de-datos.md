@@ -3,7 +3,9 @@
 <img src="https://github.com/abnergalvez/eqa-evaluation-projects/blob/develop/documentation/images/eqa-ev-data.png" width="1100">
 
 # Diccionario de datos
-| **USERS**||
+### USERS
+
+| **Campos**|**Explicacion**|
 |-------|----------------------------------------------|
 |id|Identificador correlativo utilizado para identificación|
 |firstname|Nombres|
@@ -39,3 +41,8 @@
 |industry_id|identificador de la industria a la que pertenece|
 |account_id| identificador de datos de cuenta bancaria |
 |role_id| identificador de rol (administrador, evaluador, gestor, visualizador, institución)|
+
+NOTAS:
+ 
+* La agregación de otros campos o cambios debe ser examinada según lo requerido.
+* La mayoria de los campos pueden ser NULOS, solo son obligatorios los necesarios para tener una cuenta.
