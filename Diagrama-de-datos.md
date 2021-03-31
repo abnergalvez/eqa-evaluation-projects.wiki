@@ -34,7 +34,7 @@
 |idi_proyect_experience| Ha participado en evaluaciones I+D (si/no)|
 |technical_proyect_experience| Ha participado en evaluaciones técnicas (si/no)|
 |e-evalua_added|alta en E-valua (si/no)|
-|status| Estados (activo, inactivo, quiere_ser_borrado, lista_negra, otros por definir) |
+|status| Estados (activo,destacado, inactivo, quiere_ser_borrado, lista_negra, otros por definir) |
 |comments| comentarios importantes|
 |month_available| meses disponibles separados por comas (,)|
 |register_at|fecha de registro|
@@ -80,6 +80,21 @@ NOTA: el usuario puede tener muchas especialidades que también puede tener otro
 |bank_code |código del banco|
 |bank_name|Nombre del banco|
 |account_number|Numero de cuenta|
+
+NOTA: se debe agregar el tipo de cuenta (Corriente, Vista, Ahorro).
+
+### PROJECTS (a evaluar)
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|bank_code |código del banco|
+|bank_code |código del banco|
+|bank_code |código del banco|
+|bank_code |código del banco|
+|bank_code |código del banco|
+|bank_code |código del banco|
+|bank_code |código del banco|
+|bank_code |código del banco|
+|bank_code |código del banco|
 
 NOTA: se debe agregar el tipo de cuenta (Corriente, Vista, Ahorro).
 
