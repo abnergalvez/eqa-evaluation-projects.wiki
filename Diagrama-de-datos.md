@@ -3,6 +3,7 @@
 <img src="https://github.com/abnergalvez/eqa-evaluation-projects/blob/develop/documentation/images/eqa-ev-data.png" width="1100">
 
 # Diccionario de datos
+
 ### USERS
 
 | **Campos**|**Explicacion**|
@@ -46,3 +47,40 @@ NOTAS:
  
 * La agregación de otros campos o cambios debe ser examinada según lo requerido.
 * La mayoria de los campos pueden ser NULOS, solo son obligatorios los necesarios para tener una cuenta.
+
+### ROLES
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|name|Nombre del rol (administrador, evaluador, gestor, visualizador, institución)|
+|description| descripción del rol y privilegios que tiene|
+
+### SECTORS
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|name|Nombre del sector económico (PRIMARIO, SECUNDARIO, TERCIARIO)|
+
+### INDUSTRIES
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|name|Nombre de la industria o sector temático (Biología, Bioquímica, etc...)|
+
+NOTA: se deben unificar las industrias repetidas y limpiar datos.
+
+### SPECIALITIES
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|name|Nombre de la especialidad profesional |
+|user_id| identificador asociado al usuario|
+
+NOTA: el usuario puede tener muchas especialidades que también puede tener otro usuario.
+
+### ACCOUNTS
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|bank_code |código del banco|
+|bank_name|Nombre del banco|
+|account_number|Numero de cuenta|
+
+NOTA: se debe agregar el tipo de cuenta (Corriente, Vista, Ahorro).
+
+
