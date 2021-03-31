@@ -107,4 +107,19 @@ NOTA: se debe agregar el tipo de cuenta (Corriente, Vista, Ahorro).
 
 NOTA: .
 
+### CALLS
+| **Campos**|**Explicación**|
+|-------|----------------------------------------------|
+|name| Nombre de la convocatoria|
+|description| Descripción de la convocatoria|
+|institution| Institución encargada de la convocatoria (CORFO)|
+|start_date_evaluation| fecha de inicia de la evaluación |
+|end_date_evaluation| fecha de termino de la evaluación |
+|status| estado (activo, inactivo, terminada, cerrada, suspendida, otros) |
+|evaluation_guide_path| Guia de evaluación url interna|
+|evaluation_guide_url| Guia de evaluación url externa |
+|evaluation_guide_video| Guia de evaluación url video |
+|type| Tipo de convocatoria (técnica, IDI, comite, otros)|
+
+NOTA: .
 
