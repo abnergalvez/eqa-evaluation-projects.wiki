@@ -3,7 +3,7 @@
 * [Antecedentes Generales](https://github.com/abnergalvez/eqa-evaluation-projects/wiki)
 * [Definiciones](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Definiciones)
 * [Diagrama de Actividades](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Diagrama-de-actividades)
-* [Diagrama de Secuencia](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Diagrama-de-secuencia)
+* [Interacciones/Funciones de Usuarios](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Interacciones-y-funciones-de-usuarios)
 * [Diagrama de Datos](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Diagrama-de-datos)
 * [Estados de Aplicacion](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Estados)
 * [Snippets](https://github.com/abnergalvez/eqa-evaluation-projects/wiki/Snippets)
